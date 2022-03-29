@@ -14,16 +14,20 @@ Basic queries can also use the "{@literal <}" or "{@literal >}" operators on num
 
 Multiple queries can be combined with "," (AND logical operator) or "'" (OR logical operator).
 
-**Basic example : **
+**Basic example**
+
 ?query=mmid:FMU02664 will return all metamodels where mmid contains "FMU02664"
 
 **example with AND operator**
+
 ?query=mmid:FMU02664,outputType:Coniferous will return all metamodels where mmid contains "FMU02664" AND where outputType contains "Coniferous"
 
 **example with OR operator**
+
 ?query=mmid:FMU02664,outputType:Coniferous will return all metamodels where mmid contains "FMU02664" OR where outputType contains "Coniferous"
 
 **example with numerical comparison **
+
 ?query=nbRealizations>1000 will return all metamodels where nbRealizations is higher than 1000
 
 ## Prediction API
