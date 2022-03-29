@@ -40,11 +40,11 @@ This endpoint gets a single prediction set from a metamodel and optionally the v
 
 > **name** The name of the metamodel (StratumGroupID)
 
-> **ageyrmin** The starting desired ageyr (will be included)
+> **ageyrmin** The starting desired ageyr (will be included). Range=[1,150]
 
-> **ageyrmax** The end desired ageyr (will be included)
+> **ageyrmax** The end desired ageyr (will be included). Range=[ageyrmin+1,150]
 
-> **step** (optional) The number of years between each step (default value is 1)
+> **step** (optional) The number of years between each step (default value is 1). Range=[1,ageyrmax-ageyrmin]
 
 > **varout**(optional) The desired variance output.  Default value is "none".  Other possible values are : "PARAMEST" (Parameter Estimates) and "PARAMESTRE" (Parameter Estimates with Random Effect)
 
@@ -65,15 +65,15 @@ This endpoint gets multiple prediction sets from a metamodel using Monte Carlo s
 
 > **name** The name of the metamodel (StratumGroupID)
 
-> **ageyrmin** The starting desired ageyr (will be included)
+> **ageyrmin** The starting desired ageyr (will be included). Range=[1,150]
 
-> **ageyrmax** The end desired ageyr (will be included)
+> **ageyrmax** The end desired ageyr (will be included). Range=[ageyrmin+1,150]
 
-> **step** (optional) The number of years between each step (default value is 1)
+> **step** (optional) The number of years between each step (default value is 1). Range=[1,ageyrmax-ageyrmin]
 
-> **nbSubjects** (optional) The desired number of subjects in the output data (default value is 1)
+> **nbSubjects** (optional) The desired number of subjects in the output data (default value is 1). Range=[1,1000]
 
-> **nbRealizations** (optional) The desired number of realizations in the output data (default value is 1)
+> **nbRealizations** (optional) The desired number of realizations in the output data (default value is 1). Range=[1,1000]
 
 **return value**
 
