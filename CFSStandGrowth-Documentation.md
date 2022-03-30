@@ -38,7 +38,7 @@ This endpoint gets a single prediction set from a metamodel and optionally the v
 
 **Parameters : **
 
-> **name** The name of the metamodel (StratumGroupID)
+> **mmid** The unique id of the metamodel (mmid)
 
 > **ageyrmin** The starting desired ageyr (will be included). Range=[1,150]
 
@@ -63,7 +63,7 @@ This endpoint gets multiple prediction sets from a metamodel using Monte Carlo s
 
 **Parameters : **
 
-> **name** The name of the metamodel (StratumGroupID)
+> **mmid** The unique id of the metamodel (mmid)
 
 > **ageyrmin** The starting desired ageyr (will be included). Range=[1,150]
 
