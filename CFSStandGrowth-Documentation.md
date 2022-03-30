@@ -7,7 +7,7 @@ This API is used to list and filter metamodels so that the user can get a list o
 ### /metamodels
 This method lists all the metamodels available in the database.  It also exposes the available fields in a metamodel, so the user can select one or more fields to use in a filter query explained below.
 
-### /search?query=
+### /filter?query=
 This method applies a simple filtering query to the metamodels database and returns the metamodels that match the query.
 Query basic syntax is field:value in which case returned metamodels will have "value" in "field".
 Basic queries can also use the "{@literal <}" or "{@literal >}" operators on numerical values.
