@@ -71,9 +71,9 @@ This endpoint gets multiple prediction sets from a metamodel using Monte Carlo s
 
 > **step** (optional) The number of years between each step (default value is 1). Range=[1,ageyrmax-ageyrmin]
 
-> **nbSubjects** (optional) The desired number of subjects in the output data (default value is 1). Range=[1,1000]
+> **nbsub** (optional) The desired number of subjects in the output data (default value is 1). Range=[1,1000]
 
-> **nbRealizations** (optional) The desired number of realizations in the output data (default value is 1). Range=[1,1000]
+> **nbreal** (optional) The desired number of realizations in the output data (default value is 1). Range=[1,1000]
 
 **return value**
 
