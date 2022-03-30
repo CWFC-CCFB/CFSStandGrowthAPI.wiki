@@ -33,7 +33,7 @@ Multiple queries can be combined with "," (AND logical operator) or "'" (OR logi
 ## Prediction API
 This API allows getting predictions from a single metamodel using its mmid.
 
-### /predict?name=...&ageyrmin=...&ageyrmax=...&step=...[&varout=...]
+### /predict?name=...&ageyrmin=...&ageyrmax=...[&step=...][&varout=...]
 This endpoint gets a single prediction set from a metamodel and optionally the variance.
 
 **Parameters : **
