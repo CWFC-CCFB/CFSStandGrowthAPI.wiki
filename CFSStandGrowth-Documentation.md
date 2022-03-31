@@ -49,7 +49,7 @@ will return all metamodels where nbRealizations is higher than 1000
 ## Prediction API
 This API allows getting predictions from a single metamodel using its mmid.
 
-### /predict?name=...&ageyrmin=...&ageyrmax=...[&step=...][&varout=...]
+### /predict?mmid=...&ageyrmin=...&ageyrmax=...[&step=...][&varout=...]
 This endpoint gets a single prediction set from a metamodel and optionally the variance.
 
 **Parameters : **
@@ -74,7 +74,7 @@ a hashmap containing :
 > variance data under the key "predictionVariance" if PARAMEST or PARAMESTRE was specified in the varout param containing :
 > * variance value with the ageyear as key
 
-### /predictmc
+### /predictmc?mmid=...&ageyrmin=...&ageyrmax=...[&step=...][&nbsub=...][&nbreal=...]
 This endpoint gets multiple prediction sets from a metamodel using Monte Carlo simulation of its parameters.
 
 **Parameters : **
